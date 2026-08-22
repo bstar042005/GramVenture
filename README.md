@@ -399,17 +399,6 @@ Before submission, verify that the link:
 
 ---
 
-## Presentation
-
-The complete hackathon presentation is available here:
-
-**Canva PPT:**
-https://canva.link/pqz545xj2e00ub7
-
-A PDF version is also provided for easy viewing.
-
----
-
 ## Hackathon
 
 **Women Who Master — Individual GenAI Hackathon**
@@ -430,11 +419,3 @@ A PDF version is also provided for easy viewing.
 
 **Name:** Bhavya Vaish
 **Location:** Pune, India
-
----
-
-## Project Status
-
-**Status:** Working prototype under development
-
-The repository will be updated with the final PartyRock link, testing evidence, progress screenshots and final presentation before submission.
