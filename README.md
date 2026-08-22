@@ -354,33 +354,25 @@ The project is designed around the hackathon's evaluation criteria:
 ## Repository Structure
 
 ```text
-rural-venture-navigator/
+GramVenture/
 │
 ├── README.md
 │
-├── presentation/
-│   ├── Rural_Venture_Navigator_Presentation.pptx
-│   └── Rural_Venture_Navigator_Presentation.pdf
-│
-├── documentation/
-│   ├── problem-statement.pdf
-│   └── solution-overview.md
-│
-├── prototype/
-│   ├── partyrock-link.txt
-│   └── prompts.md
+├── assets/
+│   └── logo.png
 │
 ├── evidence/
 │   ├── 10AM-progress.png
-│   ├── 12PM-progress.png
-│   └── testing/
-│       ├── test-01.png
-│       ├── test-02.png
-│       └── test-03.png
+│   └── 12PM-progress.png
 │
-└── assets/
-    ├── logo.png
-    └── screenshots/
+├── presentations/
+│   └── ASPIRE_FOR_HER_LOGITECH.pdf
+│
+├── prompts/
+│   └── prompts.md
+│
+└── prototype/
+    └── partyrock-link.txt
 ```
 
 ---
